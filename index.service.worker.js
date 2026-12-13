@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797169852|3060317';
+const CACHE_VERSION = '1797175850|6947290';
 /** @type {string} */
 const CACHE_PREFIX = 'SwordStick-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
